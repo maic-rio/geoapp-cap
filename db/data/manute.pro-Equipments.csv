@@ -1,0 +1,7 @@
+ID,name,serialNumber,location,category_code
+11111111-1111-4111-8111-111111111111,Compressor de Ar CA-01,CA-01-2020,"Planta A - Sala de Compressores",MEC
+22222222-2222-4222-8222-222222222222,Motriz Hidráulica MH-02,MH-02-2019,"Planta B - Hidráulica",HYD
+33333333-3333-4333-8333-333333333333,Painel Elétrico PE-03,PE-03-2018,"Planta A - Subestação",ELEC
+44444444-4444-4444-8444-444444444444,Sensor de Pressão SP-04,SP-04-2021,"Planta C - Linha 4",INST
+55555555-5555-4555-8555-555555555555,Bomba Hidráulica BH-05,BH-05-2017,"Planta B - Hidráulica",HYD
+66666666-6666-4666-8666-666666666666,Motor Elétrico ME-06,ME-06-2022,"Planta A - Linha 2",ELEC
